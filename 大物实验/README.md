@@ -9,4 +9,5 @@
 * **大物实验（上）**：没有考试。
 * **大物实验（下）**：考试形式为 **四选一**，试卷题目大概率不变，可以参考下图：
 
-![Uploading 4c4cd9b37f3efa0a6211ef69b72bb0e2.jpg…]()
+<img width="1365" height="1919" alt="4c4cd9b37f3efa0a6211ef69b72bb0e2" src="https://github.com/user-attachments/assets/25544ed2-559c-4b34-a3f8-708d7b7b69ef" />
+
