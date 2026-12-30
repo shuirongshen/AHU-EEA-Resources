@@ -1,4 +1,4 @@
-# AHU-Automation-Resources
+# AHU-Electrical Engineering and Automation-Resources
 
 安徽大学电气学院学习资料库，主要收录课程相关的复习资料与历年试卷。（最近也在复习期末，试卷没全部整理好，急用的同学可以发邮件要相应的科目）
 
